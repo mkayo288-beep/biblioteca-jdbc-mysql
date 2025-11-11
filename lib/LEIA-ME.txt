@@ -1,0 +1,37 @@
+====================================================
+INSTRUÇÕES PARA ADICIONAR O DRIVER JDBC DO MYSQL
+====================================================
+
+Para que o projeto funcione corretamente, você precisa adicionar o driver JDBC do MySQL nesta pasta.
+
+PASSO A PASSO:
+
+1. Acesse o site oficial do MySQL:
+   https://dev.mysql.com/downloads/connector/j/
+
+2. Baixe a versão mais recente do MySQL Connector/J
+   - Escolha "Platform Independent"
+   - Baixe o arquivo ZIP
+
+3. Extraia o arquivo ZIP baixado
+
+4. Localize o arquivo .jar (exemplo: mysql-connector-java-8.0.33.jar)
+
+5. Copie o arquivo .jar para esta pasta (lib/)
+
+6. O arquivo final deve estar em:
+   biblioteca-jdbc/lib/mysql-connector-java-X.X.XX.jar
+
+ALTERNATIVA - Maven:
+
+Se preferir usar Maven, adicione esta dependência ao pom.xml:
+
+<dependency>
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-java</artifactId>
+    <version>8.0.33</version>
+</dependency>
+
+====================================================
+
+Após adicionar o driver, você poderá compilar e executar o projeto normalmente.
